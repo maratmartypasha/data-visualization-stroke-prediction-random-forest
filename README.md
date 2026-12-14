@@ -76,9 +76,6 @@ Following the original paper, SMOTE was applied to the whole dataset **before** 
 ```
 ├── stroke_prediction.ipynb                    # full notebook with outputs
 ├── requirements.txt                           # Python packages used
-├── docs/
-│   ├── stroke_prediction_report_id.pdf        # project report (Indonesian)
-│   └── stroke_prediction_slides_id.pdf        # presentation slides (Indonesian)
 └── figures/                                   # figures used in this README
 ```
 
