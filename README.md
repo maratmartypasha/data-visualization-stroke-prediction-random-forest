@@ -6,7 +6,6 @@ This project analyses which demographic, clinical and behavioural factors are li
 
 > Final project for the **Data Analysis and Visualization** (Analisis dan Visualisasi Data) course, Information Systems, Universitas Airlangga (2025).
 > **Team (Group 16):** Muhammad Raka, Marat Martypasha
-> 🎥 [Presentation video (YouTube)](https://youtu.be/PECu9xR2Qdc)
 
 ---
 
